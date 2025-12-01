@@ -1,0 +1,682 @@
+{
+    "classification_head/bias": [
+        1000
+    ],
+    "classification_head/kernel": [
+        1536,
+        1000
+    ],
+    "cls": [
+        1,
+        1,
+        768
+    ],
+    "conv_projection/bias": [
+        768
+    ],
+    "conv_projection/kernel": [
+        16,
+        16,
+        3,
+        768
+    ],
+    "layer_norm/beta": [
+        768
+    ],
+    "layer_norm/gamma": [
+        768
+    ],
+    "pos_embedding": [
+        1,
+        197,
+        768
+    ],
+    "transformer_block_0/attention/key/bias": [
+        768
+    ],
+    "transformer_block_0/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_0/attention/query/bias": [
+        768
+    ],
+    "transformer_block_0/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_0/attention/value/bias": [
+        768
+    ],
+    "transformer_block_0/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_0/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_0/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_0/dense_1/bias": [
+        768
+    ],
+    "transformer_block_0/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_0/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_0/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_0/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_0/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_0/output/dense/bias": [
+        768
+    ],
+    "transformer_block_0/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_1/attention/key/bias": [
+        768
+    ],
+    "transformer_block_1/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_1/attention/query/bias": [
+        768
+    ],
+    "transformer_block_1/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_1/attention/value/bias": [
+        768
+    ],
+    "transformer_block_1/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_1/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_1/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_1/dense_1/bias": [
+        768
+    ],
+    "transformer_block_1/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_1/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_1/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_1/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_1/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_1/output/dense/bias": [
+        768
+    ],
+    "transformer_block_1/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_10/attention/key/bias": [
+        768
+    ],
+    "transformer_block_10/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_10/attention/query/bias": [
+        768
+    ],
+    "transformer_block_10/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_10/attention/value/bias": [
+        768
+    ],
+    "transformer_block_10/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_10/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_10/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_10/dense_1/bias": [
+        768
+    ],
+    "transformer_block_10/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_10/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_10/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_10/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_10/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_10/output/dense/bias": [
+        768
+    ],
+    "transformer_block_10/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_11/attention/key/bias": [
+        768
+    ],
+    "transformer_block_11/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_11/attention/query/bias": [
+        768
+    ],
+    "transformer_block_11/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_11/attention/value/bias": [
+        768
+    ],
+    "transformer_block_11/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_11/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_11/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_11/dense_1/bias": [
+        768
+    ],
+    "transformer_block_11/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_11/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_11/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_11/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_11/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_11/output/dense/bias": [
+        768
+    ],
+    "transformer_block_11/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_2/attention/key/bias": [
+        768
+    ],
+    "transformer_block_2/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_2/attention/query/bias": [
+        768
+    ],
+    "transformer_block_2/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_2/attention/value/bias": [
+        768
+    ],
+    "transformer_block_2/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_2/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_2/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_2/dense_1/bias": [
+        768
+    ],
+    "transformer_block_2/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_2/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_2/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_2/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_2/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_2/output/dense/bias": [
+        768
+    ],
+    "transformer_block_2/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_3/attention/key/bias": [
+        768
+    ],
+    "transformer_block_3/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_3/attention/query/bias": [
+        768
+    ],
+    "transformer_block_3/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_3/attention/value/bias": [
+        768
+    ],
+    "transformer_block_3/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_3/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_3/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_3/dense_1/bias": [
+        768
+    ],
+    "transformer_block_3/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_3/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_3/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_3/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_3/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_3/output/dense/bias": [
+        768
+    ],
+    "transformer_block_3/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_4/attention/key/bias": [
+        768
+    ],
+    "transformer_block_4/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_4/attention/query/bias": [
+        768
+    ],
+    "transformer_block_4/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_4/attention/value/bias": [
+        768
+    ],
+    "transformer_block_4/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_4/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_4/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_4/dense_1/bias": [
+        768
+    ],
+    "transformer_block_4/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_4/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_4/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_4/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_4/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_4/output/dense/bias": [
+        768
+    ],
+    "transformer_block_4/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_5/attention/key/bias": [
+        768
+    ],
+    "transformer_block_5/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_5/attention/query/bias": [
+        768
+    ],
+    "transformer_block_5/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_5/attention/value/bias": [
+        768
+    ],
+    "transformer_block_5/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_5/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_5/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_5/dense_1/bias": [
+        768
+    ],
+    "transformer_block_5/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_5/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_5/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_5/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_5/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_5/output/dense/bias": [
+        768
+    ],
+    "transformer_block_5/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_6/attention/key/bias": [
+        768
+    ],
+    "transformer_block_6/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_6/attention/query/bias": [
+        768
+    ],
+    "transformer_block_6/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_6/attention/value/bias": [
+        768
+    ],
+    "transformer_block_6/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_6/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_6/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_6/dense_1/bias": [
+        768
+    ],
+    "transformer_block_6/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_6/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_6/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_6/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_6/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_6/output/dense/bias": [
+        768
+    ],
+    "transformer_block_6/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_7/attention/key/bias": [
+        768
+    ],
+    "transformer_block_7/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_7/attention/query/bias": [
+        768
+    ],
+    "transformer_block_7/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_7/attention/value/bias": [
+        768
+    ],
+    "transformer_block_7/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_7/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_7/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_7/dense_1/bias": [
+        768
+    ],
+    "transformer_block_7/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_7/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_7/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_7/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_7/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_7/output/dense/bias": [
+        768
+    ],
+    "transformer_block_7/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_8/attention/key/bias": [
+        768
+    ],
+    "transformer_block_8/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_8/attention/query/bias": [
+        768
+    ],
+    "transformer_block_8/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_8/attention/value/bias": [
+        768
+    ],
+    "transformer_block_8/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_8/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_8/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_8/dense_1/bias": [
+        768
+    ],
+    "transformer_block_8/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_8/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_8/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_8/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_8/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_8/output/dense/bias": [
+        768
+    ],
+    "transformer_block_8/output/dense/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_9/attention/key/bias": [
+        768
+    ],
+    "transformer_block_9/attention/key/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_9/attention/query/bias": [
+        768
+    ],
+    "transformer_block_9/attention/query/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_9/attention/value/bias": [
+        768
+    ],
+    "transformer_block_9/attention/value/kernel": [
+        768,
+        768
+    ],
+    "transformer_block_9/dense_0/bias": [
+        3072
+    ],
+    "transformer_block_9/dense_0/kernel": [
+        768,
+        3072
+    ],
+    "transformer_block_9/dense_1/bias": [
+        768
+    ],
+    "transformer_block_9/dense_1/kernel": [
+        3072,
+        768
+    ],
+    "transformer_block_9/layer_norm_0/beta": [
+        768
+    ],
+    "transformer_block_9/layer_norm_0/gamma": [
+        768
+    ],
+    "transformer_block_9/layer_norm_1/beta": [
+        768
+    ],
+    "transformer_block_9/layer_norm_1/gamma": [
+        768
+    ],
+    "transformer_block_9/output/dense/bias": [
+        768
+    ],
+    "transformer_block_9/output/dense/kernel": [
+        768,
+        768
+    ]
+}

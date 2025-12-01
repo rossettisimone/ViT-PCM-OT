@@ -1,0 +1,682 @@
+{
+    "cls": [
+        1,
+        1,
+        768
+    ],
+    "conv_projection/bias": [
+        768
+    ],
+    "conv_projection/kernel": [
+        16,
+        16,
+        3,
+        768
+    ],
+    "dense/bias": [
+        3072
+    ],
+    "dense/kernel": [
+        768,
+        3072
+    ],
+    "dense_1/bias": [
+        768
+    ],
+    "dense_1/kernel": [
+        3072,
+        768
+    ],
+    "dense_10/bias": [
+        3072
+    ],
+    "dense_10/kernel": [
+        768,
+        3072
+    ],
+    "dense_11/bias": [
+        768
+    ],
+    "dense_11/kernel": [
+        3072,
+        768
+    ],
+    "dense_12/bias": [
+        3072
+    ],
+    "dense_12/kernel": [
+        768,
+        3072
+    ],
+    "dense_13/bias": [
+        768
+    ],
+    "dense_13/kernel": [
+        3072,
+        768
+    ],
+    "dense_14/bias": [
+        3072
+    ],
+    "dense_14/kernel": [
+        768,
+        3072
+    ],
+    "dense_15/bias": [
+        768
+    ],
+    "dense_15/kernel": [
+        3072,
+        768
+    ],
+    "dense_16/bias": [
+        3072
+    ],
+    "dense_16/kernel": [
+        768,
+        3072
+    ],
+    "dense_17/bias": [
+        768
+    ],
+    "dense_17/kernel": [
+        3072,
+        768
+    ],
+    "dense_18/bias": [
+        3072
+    ],
+    "dense_18/kernel": [
+        768,
+        3072
+    ],
+    "dense_19/bias": [
+        768
+    ],
+    "dense_19/kernel": [
+        3072,
+        768
+    ],
+    "dense_2/bias": [
+        3072
+    ],
+    "dense_2/kernel": [
+        768,
+        3072
+    ],
+    "dense_20/bias": [
+        3072
+    ],
+    "dense_20/kernel": [
+        768,
+        3072
+    ],
+    "dense_21/bias": [
+        768
+    ],
+    "dense_21/kernel": [
+        3072,
+        768
+    ],
+    "dense_22/bias": [
+        3072
+    ],
+    "dense_22/kernel": [
+        768,
+        3072
+    ],
+    "dense_23/bias": [
+        768
+    ],
+    "dense_23/kernel": [
+        3072,
+        768
+    ],
+    "dense_3/bias": [
+        768
+    ],
+    "dense_3/kernel": [
+        3072,
+        768
+    ],
+    "dense_4/bias": [
+        3072
+    ],
+    "dense_4/kernel": [
+        768,
+        3072
+    ],
+    "dense_5/bias": [
+        768
+    ],
+    "dense_5/kernel": [
+        3072,
+        768
+    ],
+    "dense_6/bias": [
+        3072
+    ],
+    "dense_6/kernel": [
+        768,
+        3072
+    ],
+    "dense_7/bias": [
+        768
+    ],
+    "dense_7/kernel": [
+        3072,
+        768
+    ],
+    "dense_8/bias": [
+        3072
+    ],
+    "dense_8/kernel": [
+        768,
+        3072
+    ],
+    "dense_9/bias": [
+        768
+    ],
+    "dense_9/kernel": [
+        3072,
+        768
+    ],
+    "layer_normalization/beta": [
+        768
+    ],
+    "layer_normalization/gamma": [
+        768
+    ],
+    "layer_normalization_1/beta": [
+        768
+    ],
+    "layer_normalization_1/gamma": [
+        768
+    ],
+    "layer_normalization_10/beta": [
+        768
+    ],
+    "layer_normalization_10/gamma": [
+        768
+    ],
+    "layer_normalization_11/beta": [
+        768
+    ],
+    "layer_normalization_11/gamma": [
+        768
+    ],
+    "layer_normalization_12/beta": [
+        768
+    ],
+    "layer_normalization_12/gamma": [
+        768
+    ],
+    "layer_normalization_13/beta": [
+        768
+    ],
+    "layer_normalization_13/gamma": [
+        768
+    ],
+    "layer_normalization_14/beta": [
+        768
+    ],
+    "layer_normalization_14/gamma": [
+        768
+    ],
+    "layer_normalization_15/beta": [
+        768
+    ],
+    "layer_normalization_15/gamma": [
+        768
+    ],
+    "layer_normalization_16/beta": [
+        768
+    ],
+    "layer_normalization_16/gamma": [
+        768
+    ],
+    "layer_normalization_17/beta": [
+        768
+    ],
+    "layer_normalization_17/gamma": [
+        768
+    ],
+    "layer_normalization_18/beta": [
+        768
+    ],
+    "layer_normalization_18/gamma": [
+        768
+    ],
+    "layer_normalization_19/beta": [
+        768
+    ],
+    "layer_normalization_19/gamma": [
+        768
+    ],
+    "layer_normalization_2/beta": [
+        768
+    ],
+    "layer_normalization_2/gamma": [
+        768
+    ],
+    "layer_normalization_20/beta": [
+        768
+    ],
+    "layer_normalization_20/gamma": [
+        768
+    ],
+    "layer_normalization_21/beta": [
+        768
+    ],
+    "layer_normalization_21/gamma": [
+        768
+    ],
+    "layer_normalization_22/beta": [
+        768
+    ],
+    "layer_normalization_22/gamma": [
+        768
+    ],
+    "layer_normalization_23/beta": [
+        768
+    ],
+    "layer_normalization_23/gamma": [
+        768
+    ],
+    "layer_normalization_3/beta": [
+        768
+    ],
+    "layer_normalization_3/gamma": [
+        768
+    ],
+    "layer_normalization_4/beta": [
+        768
+    ],
+    "layer_normalization_4/gamma": [
+        768
+    ],
+    "layer_normalization_5/beta": [
+        768
+    ],
+    "layer_normalization_5/gamma": [
+        768
+    ],
+    "layer_normalization_6/beta": [
+        768
+    ],
+    "layer_normalization_6/gamma": [
+        768
+    ],
+    "layer_normalization_7/beta": [
+        768
+    ],
+    "layer_normalization_7/gamma": [
+        768
+    ],
+    "layer_normalization_8/beta": [
+        768
+    ],
+    "layer_normalization_8/gamma": [
+        768
+    ],
+    "layer_normalization_9/beta": [
+        768
+    ],
+    "layer_normalization_9/gamma": [
+        768
+    ],
+    "pos_embedding": [
+        1,
+        197,
+        768
+    ],
+    "tf_vi_t_attention/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_1/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_1/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_1/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_1/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_1/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_1/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_1/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_1/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_10/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_10/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_10/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_10/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_10/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_10/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_10/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_10/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_11/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_11/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_11/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_11/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_11/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_11/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_11/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_11/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_2/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_2/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_2/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_2/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_2/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_2/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_2/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_2/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_3/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_3/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_3/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_3/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_3/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_3/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_3/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_3/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_4/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_4/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_4/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_4/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_4/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_4/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_4/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_4/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_5/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_5/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_5/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_5/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_5/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_5/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_5/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_5/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_6/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_6/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_6/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_6/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_6/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_6/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_6/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_6/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_7/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_7/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_7/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_7/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_7/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_7/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_7/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_7/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_8/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_8/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_8/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_8/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_8/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_8/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_8/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_8/output/dense/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_9/attention/key/bias": [
+        768
+    ],
+    "tf_vi_t_attention_9/attention/key/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_9/attention/query/bias": [
+        768
+    ],
+    "tf_vi_t_attention_9/attention/query/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_9/attention/value/bias": [
+        768
+    ],
+    "tf_vi_t_attention_9/attention/value/kernel": [
+        768,
+        768
+    ],
+    "tf_vi_t_attention_9/output/dense/bias": [
+        768
+    ],
+    "tf_vi_t_attention_9/output/dense/kernel": [
+        768,
+        768
+    ],
+    "vi_tdino_base/classification_head/bias": [
+        1000
+    ],
+    "vi_tdino_base/classification_head/kernel": [
+        1536,
+        1000
+    ],
+    "vi_tdino_base/layer_normalization_24/beta": [
+        768
+    ],
+    "vi_tdino_base/layer_normalization_24/gamma": [
+        768
+    ]
+}

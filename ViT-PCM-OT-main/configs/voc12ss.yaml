@@ -1,0 +1,97 @@
+EXP:
+    ID: voc12ss__
+    OUTPUT_DIR: data
+    LOGS_DIR: logs
+    WEIGHTS_DIR: weights
+    RESULTS_DIR: results
+    NUM_GPUS: 0,1
+    NODE_PER_GPU: 1
+
+DATASET:
+    NAME: voc12ss
+    ROOT: ./datasets/voc12/tfrecord
+    LABELS: ./datasets/voc12/labels.txt
+    NUM_CLASSES: 21
+    BACKGROUND_LABEL: 0
+    IGNORE_LABEL: 255
+    PSEUDO_LABELS_RATIO: 100 # <0..100> 
+    DO_HUNG_MATCH: True
+    USE_SALIENCY: False
+    NORMALIZATION: keras # <keras, pytorch>
+    SPLIT:
+        # it is possible to specify more than one set
+        # divided by comma, e.g. VAL: train, val
+        TRAIN: sstrainaug
+        VAL: ssval # <train, val>
+        TEST: ssval # <train, trainaug, val, test>
+    AUGMENTATIONS:
+        PROB_ROT90: 0.5
+        PROB_FLIP_LR: 0.5
+        PROB_FLIP_UD: 0.5
+        PROB_COLOR_SAT: 0.5
+        PROB_COLOR_BRIGHT: 0.5
+        PROB_COLOR_CONT: 0.5
+        PROB_COLOR_HUE: 0.5
+        PROB_COLOR_GRAY: 0.0
+        PROB_CROP: 0.5
+        CROP_TYPE: uniform # or 'uniform' or 'normal'
+        CROP_SIZE: [96, 128, 160, 192, 224]
+        NUM_CROPS: 1
+        SCALE_SIZE: 192
+        STD_DIM: 96
+
+DATALOADER:
+    NUM_WORKERS: 24
+
+IMAGE:
+    SIZE:
+        TRAIN: 384
+        VAL: 384
+        TEST: 960
+
+MODEL:
+    PRETRAINED: imagenet21k+imagenet2012 # dino_imagenet21k+imagenet2012
+    NAME: ViT_B16 # <ViT_S16, ViT_B16, ViT_L16>
+    LSTM: HV_BiLSTM
+    LOC: PCM
+    INIT_MODEL: # None
+    PATCH_SIZE: 16
+    HIDDEN_SIZE: 192
+    NUM_BLOCK_UNFREEZE: 5
+
+SOLVER:
+    BATCH_SIZE:
+        TRAIN: 16
+        VAL: 20
+        TEST: 1
+    LR_WARMUP: 1.0e-3
+    LR: 1.0e-4
+    EPOCHS_WARMUP: 1
+    EPOCHS: 80
+    DROPOUT: 0.2
+    DROP_PATCH: 0.2
+    OPTIMIZER: Adam
+    LOSS_MCE_GLOBAL: True
+    LOSS_MCE_LOCAL: False
+    LOSS_MLE_GLOBAL: False
+    LOSS_ET: False
+    LOSS_REG: True
+    LOSS_SWAP: True
+    MERGED_STEP: True
+    SINK_ITER: 3
+    SINK_EPS: 1.0e-1
+    QUEUE:
+        CAPACITY: # None
+    DELTA: 0.01
+    SHARPEN: 0.7
+    UNIT_AREA: 'update' # <uniform, update, opt_dataset, opt_batch, opt_batch_crop>
+
+CRF:
+    ITER_MAX: 10
+    POS_W: 3
+    POS_XY_STD: 1
+    BI_W: 4
+    BI_XY_STD: 67
+    BI_RGB_STD: 3
+
+
